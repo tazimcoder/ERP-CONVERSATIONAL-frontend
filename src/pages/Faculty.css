@@ -1,0 +1,114 @@
+/* src/pages/Faculty.css */
+
+.faculty-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+}
+
+/* Sidebar */
+.faculty-sidebar {
+  width: 220px;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.faculty-sidebar h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.faculty-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.faculty-sidebar ul li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  cursor: pointer;
+}
+
+.faculty-sidebar ul li:hover {
+  color: #1abc9c;
+}
+
+/* Main */
+.faculty-main {
+  flex: 1;
+  padding: 30px;
+}
+
+.faculty-main h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #2c3e50;
+}
+
+/* Cards */
+.faculty-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.faculty-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.faculty-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.12);
+}
+
+.faculty-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #34495e;
+}
+
+.faculty-header p {
+  margin: 4px 0 12px;
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+.faculty-info p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.faculty-edit {
+  margin-top: 15px;
+  display: grid;
+  gap: 10px;
+}
+
+.faculty-edit label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.faculty-edit input {
+  padding: 6px 8px;
+  margin-top: 4px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.updated-time {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #999;
+}

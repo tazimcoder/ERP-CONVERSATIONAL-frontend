@@ -1,0 +1,191 @@
+ body {
+  background-color: #afafc5;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+ /* ===== Dashboard Layout ===== */
+.dashboard-page {
+  display: flex;
+  min-height: 100vh;
+  background: #cce6ff; /* light blue background */
+  font-family: "Poppins", sans-serif;
+  color: #000; /* black font */
+}
+
+/* Main content (sidebar ke baad) */
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+  margin-left: 240px; /* Sidebar fix */
+  transition: margin-left 0.3s ease;
+  overflow-x: hidden;
+  background: #e6f2ff; /* slightly lighter blue */
+  color: #000;
+}
+
+/* Chat toggle button */
+.chat-toggle-btn {
+  background-color: #3399ff;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.2s;
+}
+.chat-toggle-btn:hover {
+  background-color: #0073e6;
+  color: #fff;
+}
+
+/* ChatBot container */
+.chatbot {
+  background: #b3daff; /* blue shade */
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 400px;
+  height: 500px;
+  overflow-y: auto;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+  color: #000;
+}
+
+.chatbot .messages {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.chatbot .messages .user {
+  text-align: right;
+  margin-bottom: 8px;
+}
+
+.chatbot .messages .bot {
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.chatbot input[type="text"] {
+  width: calc(100% - 80px);
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #3399ff;
+  margin-right: 5px;
+  color: #000;
+}
+
+.chatbot button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3399ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.chatbot button:hover {
+  background-color: #0073e6;
+  color: #fff;
+}
+
+/* ===== Cards Section ===== */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+/* Cards */
+.dashboard-cards .card {
+  background: #66b3ff; /* blue card */
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+  color: #000;
+}
+.dashboard-cards .card:hover {
+  transform: translateY(-5px);
+}
+.dashboard-cards .card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #000;
+}
+.dashboard-cards .card p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* ===== Analytics Section ===== */
+.dashboard-analytics {
+  margin-top: 40px;
+}
+
+.dashboard-analytics h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+/* Charts grid */
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.chart-card {
+  background: #99ccff; /* light blue chart card */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease-in-out;
+  color: #000;
+}
+.chart-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #3399ff;
+}
+.chart-card h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* ===== Notifications Section ===== */
+.dashboard-notifications {
+  margin-top: 40px;
+}
+.dashboard-notifications h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #000;
+}
+.dashboard-notifications ul {
+  list-style: none;
+  padding: 0;
+}
+.dashboard-notifications li {
+  background: #b3d9ff; /* blue notification card */
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+  font-size: 14px;
+  color: #212c70;
+}
